@@ -26,7 +26,8 @@ import { useEffect, useRef } from 'react';
  *   // (also works on onMouseEnter — the handler reads the event's coordinates)
  */
 
-const GREENS = ['#10B981', '#22C55E'];
+// Brand "ember" lime — matches --ember / --ember-bright in the site's CSS.
+const EMBER_COLORS = ['#ccf24d', '#d8ff5c'];
 const STRIKE_EVENT = 'forgesparks:strike';
 
 /**
@@ -60,7 +61,7 @@ export function triggerHammerStrike(xOrEvent, maybeY) {
 }
 
 export default function ForgeSparks({
-  colors = GREENS,
+  colors = EMBER_COLORS,
   // Roughly how many ambient embers to keep alive per 1000px of width. "A few".
   emberDensity = 14,
   sparkCount = [30, 50], // [min, max] sparks per hammer strike

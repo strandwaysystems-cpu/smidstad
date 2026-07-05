@@ -12,7 +12,8 @@
  * Bound automatically to the primary CTAs on the page (see CTA_SELECTOR).
  */
 
-const GREENS = ['#10B981', '#22C55E'];
+// Brand "ember" lime — matches --ember / --ember-bright in styles.css.
+const EMBER_COLORS = ['#ccf24d', '#d8ff5c'];
 // Primary Call-to-Action buttons that should throw sparks when clicked.
 const CTA_SELECTOR =
   '.btn-primary, .nav-cta, .btn-card-ember, .btn-card, .form-submit';
@@ -25,7 +26,7 @@ const rand = (min, max) => min + Math.random() * (max - min);
 const pick = (arr) => arr[(Math.random() * arr.length) | 0];
 
 export function initForgeSparks({
-  colors = GREENS,
+  colors = EMBER_COLORS,
   emberDensity = 14, // ambient embers per 1000px of hero width ("a few")
   sparkCount = [30, 50], // [min, max] per hammer strike
 } = {}) {
