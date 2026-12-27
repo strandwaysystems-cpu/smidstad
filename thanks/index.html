@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Message sent | Smidstad</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#161614">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<!-- Two links on purpose: Fontshare drops General Sans when both fonts are asked for in one link -->
+<link href="https://api.fontshare.com/v2/css?f[]=clash-display@500,600,700&display=swap" rel="stylesheet">
+<link href="https://api.fontshare.com/v2/css?f[]=general-sans@400,500,600&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'General Sans',system-ui,sans-serif;background:#161614;color:#f6f4ef;font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+.hero{min-height:100vh;min-height:100svh;padding:1.5rem 3rem 4rem;display:flex;flex-direction:column;position:relative;overflow:hidden}
+.logo{position:relative;z-index:1;width:fit-content}
+.logo img{height:38px;width:auto;display:block}
+main{position:relative;z-index:1;margin:auto 0;padding:4rem 0}
+h1{font-family:'Clash Display',sans-serif;font-weight:600;font-size:clamp(3.25rem,6.5vw,6.5rem);line-height:.95;letter-spacing:-.035em;margin-bottom:1.75rem}
+p{font-size:1.1875rem;color:rgba(246,244,239,.7);max-width:32em;margin-bottom:2.25rem}
+.links{display:flex;flex-wrap:wrap;gap:.75rem;align-items:center}
+.links a{display:inline-flex;align-items:center;min-height:48px;padding:.9375rem 2rem;border-radius:100px;font-weight:600;text-decoration:none;color:#f6f4ef}
+.links .btn-primary{background:#ccf24d;color:#0d0d0c;transition:transform .2s,background .2s}
+.links .btn-primary:hover{transform:translateY(-2px);background:#d8ff5c}
+.links a:not(.btn-primary):hover{color:#ccf24d}
+a:focus-visible{outline:3px solid #ccf24d;outline-offset:4px}
+@media(max-width:768px){.hero{padding:1.25rem 1.5rem 3rem}.links a:not(.btn-primary){padding-left:0}}
+</style>
+</head>
+<body>
+<div class="hero">
+  <a href="/" class="logo" aria-label="SmidStad Digital home"><img src="/assets/logo.png" alt="SmidStad Digital"></a>
+  <main>
+    <h1>Thanks.<br>We got it.</h1>
+    <p>We'll reply within a few hours. While you wait, have a look at what your site could look like.</p>
+    <div class="links">
+      <a class="btn-primary" href="/mockups/">See sample sites →</a>
+      <a href="/">Back to the homepage</a>
+    </div>
+  </main>
+</div>
+<script type="module" src="/src/forge-sparks.js"></script>
+</body>
+</html>

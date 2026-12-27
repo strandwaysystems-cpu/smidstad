@@ -32,7 +32,9 @@
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://api.fontshare.com/v2/css?f[]=clash-display@500,600,700&f[]=general-sans@400,500,600&display=swap" rel="stylesheet">
+<!-- Two links on purpose: Fontshare drops General Sans when both fonts are asked for in one link -->
+<link href="https://api.fontshare.com/v2/css?f[]=clash-display@500,600,700&display=swap" rel="stylesheet">
+<link href="https://api.fontshare.com/v2/css?f[]=general-sans@400,500,600&display=swap" rel="stylesheet">
 
 <!-- JSON-LD -->
 <script type="application/ld+json">
@@ -335,7 +337,7 @@
     <form action="https://formsubmit.co/hello@smidstad.com" method="POST" class="reveal">
       <input type="hidden" name="_subject" value="New Smidstad Project Inquiry">
       <input type="hidden" name="_captcha" value="false">
-      <input type="hidden" name="_next" value="https://smidstad.com/thanks">
+      <input type="hidden" name="_next" value="https://smidstad.com/thanks/">
       <div class="form-row">
         <div class="form-field">
           <label for="name">Your name</label>
