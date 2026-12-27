@@ -51,3 +51,7 @@ npm run preview   # preview built site
 ## Contact Form
 
 Posts to [FormSubmit](https://formsubmit.co/) at `hello@smidstad.com`. Activate by submitting once and clicking the confirmation email.
+
+## Sample sites on the homepage
+
+The "Sample sites" section uses tall screenshots in `assets/work/` (720 x 2200) that glide on hover. The five-page samples live in `mockups/renee-baptiste/`, `mockups/leena-marsh/` and `mockups/jo-makes-dinner/`. Hostinger serves the repository root as is, so keep `assets/` and `mockups/` identical to their copies in `public/`.
