@@ -334,10 +334,11 @@
     <div class="section-label">Contact</div>
     <h2 class="reveal">Let's build<br>your site.</h2>
     <p class="reveal">Tell us about your brand and we'll reply within a few hours. Start with the $29 promo mockup or jump straight to a full build.</p>
-    <form action="https://formsubmit.co/hello@smidstad.com" method="POST" class="reveal">
-      <input type="hidden" name="_subject" value="New Smidstad Project Inquiry">
-      <input type="hidden" name="_captcha" value="false">
-      <input type="hidden" name="_next" value="https://smidstad.com/thanks/">
+    <form action="/contact.php" method="POST" class="reveal">
+      <div style="position:absolute;left:-9999px" aria-hidden="true">
+        <label for="website">Leave this empty</label>
+        <input type="text" id="website" name="website" tabindex="-1" autocomplete="off">
+      </div>
       <div class="form-row">
         <div class="form-field">
           <label for="name">Your name</label>

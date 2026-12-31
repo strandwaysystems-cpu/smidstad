@@ -50,7 +50,7 @@ npm run preview   # preview built site
 
 ## Contact Form
 
-Posts to [FormSubmit](https://formsubmit.co/) at `hello@smidstad.com`. Activate by submitting once and clicking the confirmation email.
+Posts to `contact.php`, which runs on Hostinger. It emails hello@smidstad.com through PHP `mail()` and keeps a copy of each message in `form-inquiries/inquiries.jsonl`, one folder above `public_html`, where the web can't reach it. Those copies hold names and email addresses, so clear old ones now and then. PHP doesn't run under `npm run dev`; use `php -S localhost:8080` to try the form.
 
 ## Sample sites on the homepage
 
